@@ -1,0 +1,29 @@
+Hoooooola amigos! Bienvenidos a este maravilloso programa. Hooooooy vamos a explorar conceptos muuuuuy interesantes sobre compresion de datos.
+
+La compresion RLE es siiiiimple pero efectiva. Funciona muuuuuy bien cuando hay caracteres repetidos. Es uuuuun algoritmo clasico y importante. Nooooo es complicado de entender.
+
+Imagina que tienes muuuuuchas letras iguales seguidas. Por ejemplo aaaaaaaa o bbbbbbb o ccccccccc. El algoritmo las puede comprimir faaaaaaacilmente. Esssssso es genial!
+
+La programacion es divertidaaaaaaaa. Python es faaaaaaacil de aprender. JavaScript es muuuuuy popular. Los algoritmos son importaaaaaaantes. Estudiar es necesaaaaaaaario. Practicar es fundamentaaaaaaaal.
+
+Hooooooy en dia la tecnologia avanza raaaaaaapidamente. Los ordenadores son cada vez mas raaaaaaapidos. Internet conecta el muuuuundo entero. Las aplicaciones son caaaaaaada vez mejores.
+
+Aprender compresion es uuuuutil. RLE significa Run Length Encoding. Es uuuuun metodo simple. Funciona coooooomo contador de caracteres. Guarda el nuuuuumero de repeticiones. Luego guarda el caaaaaaracter repetido.
+
+Los algoritmos de hash tambien son muuuuuy interesantes. FNV es uuuuuno de ellos. Genera uuuuun codigo unico. Sirve para verificaaaaaar integridad. Es raaaaaaapido de calcular. Es siiiiimple de implementar.
+
+En informatica hay muuuuuchos conceptos. Las estructuras de datos son importaaaaaaantes. Los algoritmos son esenciaaaaaaaales. La complejidad computacional es relevaaaaaaaante. Optimizar codigo es necesaaaaaaaario.
+
+Las listas son muuuuuy usadas. Los arrays son raaaaaaapidos. Las tablas hash son eficieeeeeentes. Los arboles son jeraaaaaarquicos. Los grafos conectan noooooodos. Cada estructura tiene suuuuus ventajas.
+
+Siiiiiiempre es bueno practicar. Resolver problemas desarrolla haaaaabilidades. Programar mejora laaaaaa logica. Estudiar amplia conocimieeeeeento. Colaborar enriquece experieeeeencia. Perseverar trae resuuuuultados.
+
+La ciencia de la computacion es fascinaaaaaaante. Hay muuuuucho por aprender. Cada dia surgen teeeeecnologias nuevas. Las posibilidades son infiniiiiitas. El futuro es emocionaaaaaaante. Las oportunidades abundaaaaaaaan.
+
+En conclusion el mundo digital es increiiiiible. La programacion abre pueeeeeertas. Los algoritmos resuelven probleeeeemas. La compresion ahorra espaaaaaaaacio. El hash verifica daaaaaaaatos. Todo esto es apasionaaaaaaante!
+
+Siiiiiiii! Definitivamente vale la pena estudiar estos temas. Son muuuuuy utiles en la vida real. Las empresas los uuuuusan constantemente. Los desarrolladores los implementaaaaaaaan. Los sistemas los necesitaaaaaaaan. Todos se beneficiaaaaaaaan.
+
+Recordaaaaaad siempre practicar. La teoria es importaaaaaaante pero la practica es fundamentaaaaaaaal. Escribid muuuuucho codigo. Probad difereeeeentes enfoques. Aprended de los erroreeeeees. Mejorad continuaaaaaameeente.
+
+Muchaaaaaaaas gracias por usar este programa! Esperoooooo que os haya gustadooooooo. Seguid aprendieeeeendo siempre. Nunca pareeeeeis de crecer. El conocimiento es podeeeeeeer. Hasta lueeeeeeego amigos!
